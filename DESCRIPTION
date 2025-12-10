@@ -13,3 +13,5 @@ LinkingTo:
     Rcpp
 Imports: 
     Rcpp
+URL: https://github.com/LJWstat/AssProb1Prac1
+BugReports: https://github.com/LJWstat/AssProb1Prac1/issues
